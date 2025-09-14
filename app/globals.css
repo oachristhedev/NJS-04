@@ -1,8 +1,14 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
+  @apply bg-gray-100;
   --foreground: #171717;
+}
+@media (prefers-color-scheme: dark) {
+  /* :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  } */
 }
 
 @theme inline {
@@ -12,15 +18,67 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
+/* body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  @apply max-w-[1980px] mx-auto;
+  @apply font-sans;
+} */
+
+* {
+  @apply box-border
+  ;
+  font-family: "Mulish", Arial, Helvetica, sans-serif
+}
+
+h1 {
+  @apply text-[240px] leading-none
+  ;
+}
+h2 {
+  @apply text-[72px] 
+  capitalize;
+}
+h3 {
+  @apply text-[60px] 
+  capitalize;
+}
+
+h4 {
+  @apply text-[48px]
+  font-medium
+  capitalize;
+}
+
+h5 {
+  @apply text-[36px]
+  font-medium
+  capitalize;
+}
+
+h6 {
+  @apply text-[24px]
+  font-medium
+  capitalize;
+}
+
+/* p {
+  @apply text-[18px]
+  font-normal;
+} */
+
+li {
+  @apply list-none;
+}
+
+a {
+  @apply no-underline 
+  font-medium;
+}
+
+.but {
+  @apply px-15 py-3 
+  rounded 
+  font-medium
+  capitalize;
 }
